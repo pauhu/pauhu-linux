@@ -27,7 +27,6 @@ For developers and system administrators working on Linux. It provides access to
 ## Backend Tools It Uses
 
 - `ask`: Linux and system administration questions.
-- `pauhu_code`: Shell commands and programming questions.
 - `pauhu_search`: Search technical reference material.
 
 ## Example
@@ -40,9 +39,9 @@ How can I identify which process is listening on port 8080?
   "id": 1,
   "method": "tools/call",
   "params": {
-    "name": "pauhu_code",
+    "name": "ask",
     "arguments": {
-      "intent": "How can I identify which process is listening on port 8080?"
+      "question": "How can I identify which process is listening on port 8080?"
     }
   }
 }
